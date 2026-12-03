@@ -1,5 +1,5 @@
 {
-    "spider": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyq.jar",
+    "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyq.jar",
     "logo": "https://origin.picgo.net/2025/10/12/new166e26b264dff8e9.gif",
     "wallpaper": "https://picsum.photos/1080/",
     "sites": [
@@ -8,11 +8,11 @@
             "name": "🏰 豆瓣┃首页",
             "type": 3,
             "api": "csp_Douban",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/pg.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/pg.jar",
             "searchable": 0,
             "changeable": 1,
             "indexs": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/douban.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/douban.json"
         },
         {
              "key": "✨水果派✨",
@@ -20,11 +20,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/水果派.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/水果派.json"
         },
         {
             "key": "✨爱污传媒✨",
@@ -32,11 +32,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/爱污传媒.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/爱污传媒.json"
         },
         {
             "key": "✨51短剧✨",
@@ -44,11 +44,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/51短剧.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/51短剧.json"
         },
         {
             "key": "✨爱色吧✨",
@@ -56,11 +56,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/爱色吧.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/爱色吧.json"
         },
         {
             "key": "✨91视频✨",
@@ -68,11 +68,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/91视频.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/91视频.json"
         },
         {
             "key": "✨SAOO✨",
@@ -82,8 +82,8 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/SAOO.json",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/SAOO.json",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
         },
         {
             "key": "✨果冻破解版✨",
@@ -93,8 +93,8 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/果冻.json",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/果冻.json",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
         },
         {
             "key": "✨百草香✨\n",
@@ -104,8 +104,8 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/百草.json",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/百草.json",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
         },
         {
             "key": "✨风流视频✨\n",
@@ -115,8 +115,8 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/风流.json",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/风流.json",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
         },
         {
             "key": "推特APP",
@@ -125,7 +125,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/推特APP.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/推特APP.py",
             "order_num": 5,
             "ext": ""
         },
@@ -135,11 +135,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/精工厂.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/精工厂.json"
         },
         {
             "key": "国产麻豆",
@@ -147,11 +147,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/国产麻豆.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/国产麻豆.json"
         },
         {
             "key": "文件夹",
@@ -159,11 +159,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/文件夹.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/文件夹.json"
         },
         {
             "key": "四区",
@@ -171,11 +171,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/四区.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/四区.json"
         },
         {
             "key": "三区",
@@ -183,11 +183,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/三区.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/三区.json"
         },
         {
             "key": "一区",
@@ -195,11 +195,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/一区.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/一区.json"
         },
         {
             "key": "自排偷拍",
@@ -207,11 +207,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/自排偷拍.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/自排偷拍.json"
         },
         {
             "key": "一个纯粹的x站",
@@ -219,22 +219,22 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/一个纯粹的x站.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/一个纯粹的x站.json"
         },
         {
             "key": "lf_js_lf_live",
             "name": "💋娱乐｜直播",
             "type": 3,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/lf_live_min.js",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/lf_live_min.js",
             "searchable": 1,
             "changeable": 0,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/live.txt"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/live.txt"
         },
         {
             "key": "玫瑰TV",
@@ -242,11 +242,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/玫瑰TV.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/玫瑰TV.json"
         },
         {
             "key": "SOAV",
@@ -254,11 +254,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/SOAV.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/SOAV.json"
         },
         {
             "key": "51短剧",
@@ -266,11 +266,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/51短剧.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/51短剧.json"
         },
         {
             "key": "旺仔小乔",
@@ -278,11 +278,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/旺仔小乔.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/旺仔小乔.json"
         },
         {
             "key": "高端外泄",
@@ -290,11 +290,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/高端外泄.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/高端外泄.json"
         },
         {
             "key": "初の体验",
@@ -302,11 +302,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/初の体验.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/初の体验.json"
         },
         {
             "key": "溏心次元",
@@ -314,11 +314,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/溏心次元.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/溏心次元.json"
         },
         {
             "key": "醉奶吧",
@@ -326,11 +326,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/醉奶吧.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/醉奶吧.json"
         },
         {
             "key": "麻豆视频",
@@ -338,11 +338,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/麻豆视频.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/麻豆视频.json"
         },
         {
             "key": "偷拍自拍",
@@ -350,11 +350,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/偷拍自拍.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/偷拍自拍.json"
         },
         {
             "key": "美人吹箫",
@@ -362,11 +362,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/美人吹箫.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/美人吹箫.json"
         },
         {
             "key": "55视频",
@@ -374,11 +374,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/55视频.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/55视频.json"
         },
         {
             "key": "18XXX",
@@ -386,11 +386,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/18XXX.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/18XXX.json"
         },
         {
             "key": "窜天猴",
@@ -398,11 +398,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/窜天猴.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/窜天猴.json"
         },
         {
             "key": "GDD视频",
@@ -410,11 +410,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/GDD视频.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/GDD视频.json"
         },
         {
             "key": "桃花浪",
@@ -422,11 +422,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/桃花浪.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/桃花浪.json"
         },
         {
             "key": "3Q",
@@ -434,11 +434,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/3Q.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/3Q.json"
         },
         {
             "key": "好色™ Tv",
@@ -447,7 +447,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/好色™ Tv.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/好色™ Tv.py",
             "order_num": 5,
             "ext": ""
         },
@@ -457,11 +457,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/百灵鸟在线.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/百灵鸟在线.json"
         },
         {
             "key": "樱樱女子",
@@ -469,11 +469,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/樱樱女子.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/樱樱女子.json"
         },
         {
             "key": "激动网",
@@ -481,11 +481,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/激动网.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/激动网.json"
         },
         {
             "key": "成鸡思汉",
@@ -493,11 +493,11 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/成鸡思汉.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/成鸡思汉.json"
         },
         {
             "key": "麻豆",
@@ -506,7 +506,7 @@
             "changeable": 1,
             "filterable": 1,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "style": {
                 "ratio": 1.7
             },
@@ -526,7 +526,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/ggjav.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/ggjav.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -539,7 +539,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/lavAPP.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/lavAPP.py",
             "order_num": 5,
             "ext": ""
         },
@@ -550,7 +550,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Phb.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Phb.py",
             "order_num": 5,
             "ext": ""
         },
@@ -561,7 +561,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/18.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/18.py",
             "order_num": 5,
             "ext": ""
         },
@@ -572,7 +572,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/fullhd.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/fullhd.py",
             "order_num": 5,
             "ext": ""
         }, 
@@ -583,7 +583,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/DSYS.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/DSYS.py",
             "order_num": 5,
             "ext": ""
         },
@@ -594,7 +594,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/今日看料.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/今日看料.py",
             "order_num": 5,
             "ext": ""
         },
@@ -605,7 +605,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/葡萄5区.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/葡萄5区.py",
             "order_num": 5,
             "ext": ""
         },
@@ -616,7 +616,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/肉视频.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/肉视频.py",
             "order_num": 5,
             "ext": ""
         },
@@ -627,7 +627,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/有声小说.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/有声小说.py",
             "order_num": 5,
             "ext": ""
         },
@@ -638,7 +638,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/51吸瓜动态版.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/51吸瓜动态版.py",
             "order_num": 5,
             "ext": ""
         },
@@ -649,7 +649,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/911.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/911.py",
             "order_num": 5,
             "ext": ""
         },
@@ -660,7 +660,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/91rb.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/91rb.py",
             "order_num": 5,
             "ext": ""
         },
@@ -671,7 +671,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/91RB1.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/91RB1.py",
             "order_num": 5,
             "ext": ""
         },
@@ -682,7 +682,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Chaturbate.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Chaturbate.py",
             "order_num": 5,
             "ext": ""
         },
@@ -693,7 +693,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/pornhub.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/pornhub.py",
             "order_num": 5,
             "ext": ""
         },
@@ -704,7 +704,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/ThePorn.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/ThePorn.py",
             "order_num": 5,
             "ext": ""
         },
@@ -715,7 +715,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/boyfriend.show.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/boyfriend.show.py",
             "order_num": 5,
             "ext": ""
         },
@@ -726,7 +726,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/cam4.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/cam4.py",
             "order_num": 5,
             "ext": ""
         },
@@ -737,7 +737,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/epo.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/epo.py",
             "order_num": 5,
             "ext": ""
         },
@@ -748,7 +748,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/uaa有声.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/uaa有声.py",
             "order_num": 5,
             "ext": ""
         },
@@ -759,7 +759,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Xvd.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Xvd.py",
             "order_num": 5,
             "ext": ""
         },
@@ -770,7 +770,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Xhm.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Xhm.py",
             "order_num": 5,
             "ext": ""
         },
@@ -781,7 +781,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/rou.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/rou.py",
             "order_num": 5,
             "ext": ""
         },
@@ -792,7 +792,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/gay.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/gay.py",
             "order_num": 5,
             "ext": ""
         },
@@ -803,7 +803,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/py_stgay.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/py_stgay.py",
             "order_num": 5,
             "ext": ""
         },
@@ -814,7 +814,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/py_mrav.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/py_mrav.py",
             "order_num": 5,
             "ext": ""
         },
@@ -825,7 +825,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/onlyfans gv.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/onlyfans gv.py",
             "order_num": 5,
             "ext": ""
         },
@@ -836,7 +836,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Xvideos.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Xvideos.py",
             "order_num": 5,
             "ext": ""
         },
@@ -847,7 +847,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Xhamster.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Xhamster.py",
             "order_num": 5,
             "ext": ""
         },
@@ -858,7 +858,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/py_stripchat.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/py_stripchat.py",
             "order_num": 5,
             "ext": ""
         },
@@ -869,7 +869,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/py_色播聚合.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/py_色播聚合.py",
             "order_num": 5,
             "ext": ""
         },
@@ -880,7 +880,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/4k.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/4k.py",
             "order_num": 5,
             "ext": ""
         },
@@ -891,7 +891,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黑料.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黑料.py",
             "order_num": 5,
             "ext": ""
         },
@@ -902,7 +902,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黑料不打烊.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黑料不打烊.py",
             "order_num": 5,
             "ext": ""
         },
@@ -913,7 +913,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黑料弹幕版.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黑料弹幕版.py",
             "order_num": 5,
             "ext": ""
         },
@@ -924,7 +924,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黄色仓库.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黄色仓库.py",
             "order_num": 5,
             "ext": ""
         },
@@ -935,7 +935,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/四虎视频.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/四虎视频.py",
             "order_num": 5,
             "ext": ""
         },
@@ -946,7 +946,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/好色tv.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/好色tv.py",
             "order_num": 5,
             "ext": ""
         },
@@ -957,7 +957,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/一个区.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/一个区.py",
             "order_num": 5,
             "ext": ""
         },
@@ -968,7 +968,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/七区.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/七区.py",
             "order_num": 5,
             "ext": ""
         },
@@ -979,7 +979,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/九个区.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/九个区.py",
             "order_num": 5,
             "ext": ""
         },
@@ -990,7 +990,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/中文X直播.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/中文X直播.py",
             "order_num": 5,
             "ext": ""
         },
@@ -1001,7 +1001,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/香蕉.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/香蕉.py",
             "order_num": 5,
             "ext": ""
         },
@@ -1012,7 +1012,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/禁片天堂.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/禁片天堂.py",
             "order_num": 5,
             "ext": ""
         },
@@ -1023,7 +1023,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/韩国色情电影.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/韩国色情电影.py",
             "order_num": 5,
             "ext": ""
         },
@@ -1034,7 +1034,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/小红薯APP.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/小红薯APP.py",
             "order_num": 5,
             "ext": ""
         },
@@ -1045,7 +1045,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/推特APP.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/推特APP.py",
             "order_num": 5,
             "ext": ""
         },
@@ -1056,7 +1056,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/y_139fm多分类.py",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/y_139fm多分类.py",
             "order_num": 5,
             "ext": ""
         },
@@ -1103,7 +1103,7 @@
             "name": "🔞18AV(翻）",
             "playUrl": "json:http://127.0.0.1:7891/parse/?thread=0&proxy=&url=",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/pg.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/pg.jar",
             "api": "csp_Eighteen",
             "searchable": 0
         },
@@ -1126,7 +1126,7 @@
             "name": "🔞Jable（翻）",
             "playUrl": "json:http://127.0.0.1:7891/parse/?thread=0&proxy=&url=",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/pg.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/pg.jar",
             "api": "csp_Jable",
             "searchable": 0,
             "recordable": 0
@@ -1169,7 +1169,7 @@
             "key": "pornpinoy",
             "name": "pornpinoy",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "api": "csp_XBPQ",
             "ext": {
                 "请求头": "User-Agent$MOBILE_UA",
@@ -1199,7 +1199,7 @@
             "key": "测试9",
             "name": "测试",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "api": "csp_XBPQ",
             "ext": {
                 "分类url": "https://996624.xyz/{cateId}/page/{catePg}/;;z",
@@ -1215,7 +1215,7 @@
             "filterable": 1,
             "changeable": 1,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "作者": "",
                 "站名": "",
@@ -1268,7 +1268,7 @@
             "name": "溏心女优二",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "分类url": "https://txcy-7oo1.txcy-pu.buzz/index.php/actordetail/{cateId}",
                 "直接播放": 1,
@@ -1284,7 +1284,7 @@
             "name": "小姨子",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -1315,7 +1315,7 @@
         {
             "key": "领头羊",
             "name": "领头羊",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "type": 3,
             "api": "csp_XBPQ",
             "searchable": 1,
@@ -1335,7 +1335,7 @@
             "name": "快递🔞",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -1358,7 +1358,7 @@
             "key": "夜魅",
             "name": "夜魅",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "api": "csp_XBPQ",
             "searchable": 1,
             "quickSearch": 1,
@@ -1375,7 +1375,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/bad.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/bad.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.8
@@ -1389,7 +1389,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/bad搜索1.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/bad搜索1.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.8
@@ -1403,7 +1403,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/52av2.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/52av2.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.8
@@ -1417,7 +1417,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/javday.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/javday.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -1431,7 +1431,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/18jtv.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/18jtv.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -1445,7 +1445,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/xnxx.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/xnxx.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -1459,7 +1459,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/njavtv.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/njavtv.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -1473,7 +1473,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/爱妻艺.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/爱妻艺.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -1487,7 +1487,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/missav.app.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/missav.app.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -1501,7 +1501,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/nowavtv.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/nowavtv.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -1512,8 +1512,8 @@
             "name": "🔞爱豆传媒",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
-            "spider": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "主页url": "https://rourou.co/",
                 "直接播放": "1",
@@ -1534,7 +1534,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/91porn_asia.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/91porn_asia.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.75
@@ -1548,7 +1548,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/jable.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/jable.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -1559,8 +1559,8 @@
             "name": "🔞JAVDAY",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
-            "spider": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "主页url": "https://javday.tv/",
                 "直接播放": "1",
@@ -1578,7 +1578,7 @@
             "key": "911爆料网",
             "name": "911爆料网",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "api": "csp_XBPQ",
             "ext": {
                 "作者": "✨集✨",
@@ -1615,7 +1615,7 @@
             "api": "csp_XMVideo",
             "searchable": 1,
             "filterable": 1,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar"
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar"
         },
         {
             "key": "幸福加油站",
@@ -1653,7 +1653,7 @@
             "name": "🔞影片库🪜",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "站名": "影片库lugiao.top",
                 "主页url": "https://you.lugiao12.top/",
@@ -1671,13 +1671,13 @@
             "changeable": 1,
             "filterable": 0,
             "timeout": 60,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/moyu.jar"
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/moyu.jar"
         },
         {
             "key": "黑炮视频",
             "name": "黑炮视频",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "api": "csp_XBPQ",
             "searchable": 1,
             "quickSearch": 1,
@@ -1691,7 +1691,7 @@
             "name": "爱 AV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -1716,7 +1716,7 @@
         "key": "js_madou",
         "name": "[🈲]麻豆(js)",
         "type": 3,
-         "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/madou.js",
+         "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/madou.js",
           "searchable": 1,
           "quickSearch": 0,
           "filterable": 0,
@@ -1726,28 +1726,28 @@
             "key": "[🈲]porn[🈲]",
             "name": "[🈲]porn[🈲]",
             "type": 3,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/drpy2.min.js",
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/porn.js"
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/drpy2.min.js",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/porn.js"
         },
         {
             "key": "🈲JAVXX[🈲]",
             "name": "[🈲]JAVXX[🈲]",
             "type": 3,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/drpy2.min.js",
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/JAVXX.js"
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/drpy2.min.js",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/JAVXX.js"
         },
         {
             "key": "🈲xvideos[🈲]",
             "name": "[🈲]xvideos[🈲]",
             "type": 3,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/drpy2.min.js",
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xvideos.js"
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/drpy2.min.js",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xvideos.js"
         },
 {
             "key": "色播",
             "name": "🔞色播直播",
             "type": 3,
-            "api": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/apiv2134色播.js",
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/apiv2134色播.js",
             "searchable": 1,
             "changeable": 0
         },
@@ -1756,287 +1756,287 @@
             "name": "㊙️PornLuLu",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/PornLuLu.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/PornLuLu.json"
         },
         {
             "key": "941",
             "name": "㊙️┃941c",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/941c.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/941c.json"
         },
         {
             "key": "18",
             "name": "㊙️18j",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/18j.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/18j.json"
         },
         {
             "key": "83视频",
             "name": "㊙️83视频",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/83视频.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/83视频.json"
         },
         {
             "key": "免费影院",
             "name": "㊙️免费影院",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/免费影院.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/免费影院.json"
         },
         {
             "key": "魔法少女",
             "name": "㊙️魔法少女",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/魔法少女.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/魔法少女.json"
         },
         {
             "key": "奶妃",
             "name": "㊙️奶妃",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/奶妃.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/奶妃.json"
         },
         {
             "key": "七色谷",
             "name": "㊙️七色谷",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/七色谷.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/七色谷.json"
         },
         {
             "key": "桃花",
             "name": "㊙️桃花",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/桃花.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/桃花.json"
         },
         {
             "key": "淘精岁月",
             "name": "㊙️淘精岁月",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/淘精岁月.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/淘精岁月.json"
         },
         {
             "key": "醉奶吧",
             "name": "㊙️醉奶吧",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/醉奶吧.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/醉奶吧.json"
         },
         {
             "key": "超级精品",
             "name": "㊙️超级精品",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/超级精品.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/超级精品.json"
         },
         {
             "key": "公子别走",
             "name": "㊙️公子别走",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/公子别走.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/公子别走.json"
         },
         {
             "key": "撸铁汉",
             "name": "㊙️金陵撸铁汉",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/金陵撸铁汉.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/金陵撸铁汉.json"
         },
         {
             "key": "路漫漫",
             "name": "㊙️路漫漫",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/路漫漫动漫.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/路漫漫动漫.json"
         },
         {
             "key": "麦田",
             "name": "㊙️麦田",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/麦田.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/麦田.json"
         },
         {
             "key": "咪咪女孩",
             "name": "㊙️咪咪女孩",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/咪咪女孩.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/咪咪女孩.json"
         },
         {
             "key": "PandaAV",
             "name": "㊙️PandaAV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/PandaAV.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/PandaAV.json"
         },
         {
             "key": "91速播",
             "name": "㊙️91速播",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/91速播.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/91速播.json"
         },
         {
             "key": "69超级影院",
             "name": "㊙️69超级影院",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/69超级影院.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/69超级影院.json"
         },
         {
             "key": "🈲🔞淫岛专场",
             "name": "🈲🔞淫岛专场",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -2067,63 +2067,63 @@
             "name": "㊙️404xsvc",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/404xav.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/404xav.json"
         },
         {
             "key": "Aress",
             "name": "㊙️Aress",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Aress.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Aress.json"
         },
         {
             "key": "淫妻录",
             "name": "㊙️淫妻录",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/淫妻录.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/淫妻录.json"
         },
         {
             "key": "Aries",
             "name": "㊙️Aries",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Aries.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Aries.json"
         },
         {
             "key": "魔法少女",
             "name": "魔法少女",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -2148,7 +2148,7 @@
             "name": "魔法少女1",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -2173,7 +2173,7 @@
             "name": "魔法少女2",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -2198,7 +2198,7 @@
             "key": "花都影视",
             "name": "花都影视🔞",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "api": "csp_XBPQ",
             "ext": {
                 "请求头": "User-Agent$MOBILE_UA",
@@ -2212,20 +2212,20 @@
             "name": "㊙️色岛",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/色岛.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/色岛.json"
         },
         {
             "key": "游击队",
             "name": "游击队",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "api": "csp_XBPQ",
             "ext": {
                 "分类url": "https://bledwh.qsyjd8.yachts/cn/home/web/index.php/vod/type/{area}/id/{cateId}/page/{catePg}/{year}.html",
@@ -2237,62 +2237,62 @@
             "name": "㊙️四虎新网",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/四虎新网.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/四虎新网.json"
         },
         {
             "key": "农夫与少妇",
             "name": "㊙️┃农夫┃少妇",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/农夫与少妇.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/农夫与少妇.json"
         },
         {
             "key": "线上看女优",
             "name": "㊙️线上看女优",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/线上看女优.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/线上看女优.json"
         },
         {
             "key": "AV帝国",
             "name": "㊙️AV帝国",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/AV帝国.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/AV帝国.json"
         },
         {
             "key": "午夜y院",
             "name": "午夜y院",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "api": "csp_XBPQ",
             "searchable": 1,
             "quickSearch": 1,
@@ -2317,189 +2317,189 @@
             "name": "㊙️|Free",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Free.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Free.json"
         },
         {
             "key": "17AV",
             "name": "㊙️|17AV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/17AV.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/17AV.json"
         },
         {
             "key": "jav",
             "name": "㊙️jav",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/jav.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/jav.json"
         },
         {
             "key": "JAVSB",
             "name": "JAVSB",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/JAVSB.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/JAVSB.json"
         },
         {
             "key": "比卡",
             "name": "比卡",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/比卡.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/比卡.json"
         },
         {
             "key": "一根逼毛",
             "name": "一根逼毛",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/一根逼毛.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/一根逼毛.json"
         },
         {
             "key": "FC2",
             "name": "FC2官网",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/FC2官网.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/FC2官网.json"
         },
         {
             "key": "黑猫AV",
             "name": "黑猫AV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黑猫AV.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/黑猫AV.json"
         },
         {
             "key": "leakAV",
             "name": "leakAV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/leakAV.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/leakAV.json"
         },
         {
             "key": "NOWAV",
             "name": "NOWAV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/NOWAV.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/NOWAV.json"
         },
         {
             "key": "肉视频",
             "name": "肉视频",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/肉视频.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/肉视频.json"
         },
         {
             "key": "insta直播",
             "name": "insta直播",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/insta直播.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/insta直播.json"
         },
         {
             "key": "KISSAV",
             "name": "KISSAV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "style": {
                 "ratio": 1.43
             },
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/KISSAV.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/KISSAV.json"
         },
         {
             "key": "222cou",
             "name": "222cou",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "主页url": "http://224cuo.com/",
                 "直接播放": "1",
@@ -2515,7 +2515,7 @@
         {
             "key": "榨汁",
             "name": "榨汁姐",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "type": 3,
             "api": "csp_XBPQ",
             "searchable": 1,
@@ -2540,7 +2540,7 @@
             "type": 3,
             "playerType": 2,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -2563,7 +2563,7 @@
             "key": "小黄书",
             "name": "小黄书",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "api": "csp_XBPQ",
             "searchable": 1,
             "quickSearch": 1,
@@ -2589,7 +2589,7 @@
             "key": "辣味视频",
             "name": "🍁辣味视频🍁",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/X_XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/X_XBPQ.jar",
             "api": "csp_XBPQ",
             "ext": {
                 "分类url": "https://xsese.com/;;!",
@@ -2606,7 +2606,7 @@
             "filterable": 1,
             "timeout": 60,
             "ext": "null$$$null$$$1",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/moyu.jar"
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/moyu.jar"
         },
         {
             "key": "Xojav",
@@ -2623,13 +2623,13 @@
                 "type": "rect",
                 "ratio": 1.5
             },
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/moyu.jar"
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/moyu.jar"
         },
         {
             "key": "野鸡🐔TV",
             "name": "野鸡🐔TV",
             "type": 3,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/xyqxbpq.jar",
             "api": "csp_XBPQ",
             "searchable": 1,
             "quickSearch": 1,
@@ -2658,8 +2658,8 @@
             "name": "🔞SOAV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
-            "spider": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "style": {
                 "type": "rect",
                 "ratio": 1.5
@@ -2684,7 +2684,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/av6k.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/av6k.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2698,7 +2698,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/javffm.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/javffm.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2712,7 +2712,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/javtsunami.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/javtsunami.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2724,8 +2724,8 @@
             "type": 3,
             "api": "csp_XBPQ",
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/色花堂1.json",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/色花堂1.json",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar"
         },
         {
             "key": "csp_XYQHiker_苹果av",
@@ -2735,7 +2735,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/苹果av.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/苹果av.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2746,7 +2746,7 @@
             "name": "🔞13AV",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "style": {
                 "type": "rect",
                 "ratio": 1.5
@@ -2769,8 +2769,8 @@
             "name": "🔞18j.tv",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
-            "spider": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "主页url": "https://18j.tv/",
                 "直接播放": "1",
@@ -2790,7 +2790,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/18av.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/18av.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2804,7 +2804,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/170av.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/170av.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2815,9 +2815,9 @@
             "name": "🔞300分类",
             "type": 3,
             "api": "csp_XYQHiker",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Aoki.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/Aoki.jar",
             "filterable": 1,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/300分类.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/300分类.json"
         },
         {
             "key": "csp_XYQHiker_444咖啡",
@@ -2827,7 +2827,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/444咖啡.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/444咖啡.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2841,7 +2841,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/airav.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/airav.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2855,7 +2855,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/hohoj.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/hohoj.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2869,7 +2869,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/kanav.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/kanav.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2883,7 +2883,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/motv.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/motv.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2897,7 +2897,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/owoav.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/owoav.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2908,7 +2908,7 @@
             "name": "🔞ppp",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2926,7 +2926,7 @@
             "type": 3,
             "api": "csp_XBPQ",
             "recordable": 0,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "直接播放": "1",
                 "嗅探词": ".m3u8#.mp4",
@@ -2942,7 +2942,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/porn87.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/porn87.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2956,7 +2956,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/pornhub.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/pornhub.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2970,7 +2970,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/pornlulu.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/pornlulu.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -2984,7 +2984,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/qinav.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/qinav.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3010,7 +3010,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/xHamster.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/xHamster.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3024,7 +3024,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/xvideos.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/xvideos.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3038,7 +3038,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/18jav.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/18jav.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3052,7 +3052,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/hohoj.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/hohoj.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3063,7 +3063,7 @@
             "name": "🔞伊人",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "filterable": 1,
             "ext": {
                 "分类url": "https://yiren96.cc/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z",
@@ -3077,7 +3077,7 @@
             "name": "🔞癢癢",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "filterable": 1,
             "ext": {
                 "分类url": "https://guochan.yangyangtv13.top/index.php/vod/show/id/{cateId}/page/{catePg}.html",
@@ -3104,7 +3104,7 @@
             "type": 3,
             "api": "csp_HiPianZhiBo",
             "filterable": 1,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/182.jar"
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/182.jar"
         },
         {
             "key": "kanav",
@@ -3112,7 +3112,7 @@
             "type": 3,
             "filterable": 1,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "ext": {
                 "分类url": "https://kanav.info/index.php/vod/type/id/{cateId}.html",
                 "分类": "中文字幕$1#日韩有码$2#日韩无码$3#国产AV$4#流出自拍$22#动漫番剧$20"
@@ -3124,19 +3124,19 @@
             "type": 3,
             "api": "csp_XMVideo",
             "filterable": 1,
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/182.jar"
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/182.jar"
         },
         {
             "key": "女优色库",
             "name": "🔞女优色库",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
-            "spider": "https://ghfast.top/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
+            "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/hcnrf/333/refs/heads/main/XBPQ.jar",
             "style": {
                 "ratio": 1.7
             },
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/女优.json"
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/女优.json"
         },
         {
             "key": "csp_XYQHiker_日日撸",
@@ -3146,7 +3146,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/日日撸.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/日日撸.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3160,7 +3160,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/台湾kiss.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/台湾kiss.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3174,7 +3174,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/正妹av.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/正妹av.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3188,7 +3188,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/亚色影库.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/亚色影库.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.8
@@ -3202,7 +3202,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/朱古力.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/朱古力.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3216,7 +3216,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/杏吧视频.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/杏吧视频.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3230,7 +3230,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/丽丽av.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/丽丽av.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3244,7 +3244,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/黄色仓库123.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/黄色仓库123.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3258,7 +3258,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/黄色仓库啦.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/黄色仓库啦.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3275,7 +3275,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/紫色成人.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/紫色成人.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3289,7 +3289,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/酷爱成人网.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/酷爱成人网.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -3303,7 +3303,7 @@
             "searchable": 1,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://ghfast.top/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/鲨鱼av.json",
+            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/鲨鱼av.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
